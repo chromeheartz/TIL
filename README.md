@@ -82,6 +82,7 @@
 * [startTransition, 언제 진짜 필요한가](https://github.com/chromeheartz/TIL/blob/main/frontend/react/22.startTransition%2C%20%EC%96%B8%EC%A0%9C%20%EC%A7%84%EC%A7%9C%20%ED%95%84%EC%9A%94%ED%95%9C%EA%B0%80.md)
 * [참조 안정성을 타입으로 만들기](https://github.com/chromeheartz/TIL/blob/main/frontend/react/23.%EC%B0%B8%EC%A1%B0%20%EC%95%88%EC%A0%95%EC%84%B1%EC%9D%84%20%ED%83%80%EC%9E%85%EC%9C%BC%EB%A1%9C%20%EB%A7%8C%EB%93%A4%EA%B8%B0.md)
 * [GitHub는 diff 라인을 어떻게 빠르게 만들었나](https://github.com/chromeheartz/TIL/blob/main/frontend/react/24.GitHub%EB%8A%94%20diff%20%EB%9D%BC%EC%9D%B8%EC%9D%84%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%EB%B9%A0%EB%A5%B4%EA%B2%8C%20%EB%A7%8C%EB%93%A4%EC%97%88%EB%82%98.md)
+* [TanStack Query는 언제 GET을 보내나](https://github.com/chromeheartz/TIL/blob/main/frontend/react/25.TanStack%20Query%EB%8A%94%20%EC%96%B8%EC%A0%9C%20GET%EC%9D%84%20%EB%B3%B4%EB%82%B4%EB%82%98.md)
 
 ### Html-Css
 
