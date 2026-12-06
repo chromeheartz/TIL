@@ -86,6 +86,10 @@
 * [TanStack Query는 언제 GET을 보내나](https://github.com/chromeheartz/TIL/blob/main/frontend/react/25.TanStack%20Query%EB%8A%94%20%EC%96%B8%EC%A0%9C%20GET%EC%9D%84%20%EB%B3%B4%EB%82%B4%EB%82%98.md)
 * [TanStack Query v5는 왜 useQuery의 onSuccess를 없앴나](https://github.com/chromeheartz/TIL/blob/main/frontend/react/26.TanStack%20Query%20v5%EB%8A%94%20%EC%99%9C%20useQuery%EC%9D%98%20onSuccess%EB%A5%BC%20%EC%97%86%EC%95%B4%EB%82%98.md)
 
+### React
+
+* [App Router의 장점은 우리에게도 장점일까](https://github.com/chromeheartz/TIL/blob/main/frontend/next/01.App%20Router%EC%9D%98%20%EC%9E%A5%EC%A0%90%EC%9D%80%20%EC%9A%B0%EB%A6%AC%EC%97%90%EA%B2%8C%EB%8F%84%20%EC%9E%A5%EC%A0%90%EC%9D%BC%EA%B9%8C.md)
+
 ### Html-Css
 
 * [다크 모드를 넘어서: CSS 필터로 사용자가 UI를 직접 조정하게 하기](https://github.com/chromeheartz/TIL/blob/main/frontend/html-css/01.%EB%8B%A4%ED%81%AC%20%EB%AA%A8%EB%93%9C%EB%A5%BC%20%EB%84%98%EC%96%B4%EC%84%9C%3A%20CSS%20%ED%95%84%ED%84%B0%EB%A1%9C%20%EC%82%AC%EC%9A%A9%EC%9E%90%EA%B0%80%20UI%EB%A5%BC%20%EC%A7%81%EC%A0%91%20%EC%A1%B0%EC%A0%95%ED%95%98%EA%B2%8C%20%ED%95%98%EA%B8%B0.md)
