@@ -90,6 +90,7 @@
 
 * [App Router의 장점은 우리에게도 장점일까](https://github.com/chromeheartz/TIL/blob/main/frontend/next/01.App%20Router%EC%9D%98%20%EC%9E%A5%EC%A0%90%EC%9D%80%20%EC%9A%B0%EB%A6%AC%EC%97%90%EA%B2%8C%EB%8F%84%20%EC%9E%A5%EC%A0%90%EC%9D%BC%EA%B9%8C.md)
 * [Next.js에서 낙관적 업데이트 조정하기](https://github.com/chromeheartz/TIL/blob/main/frontend/next/02.Next.js%EC%97%90%EC%84%9C%20%EB%82%99%EA%B4%80%EC%A0%81%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%20%EC%A1%B0%EC%A0%95%ED%95%98%EA%B8%B0.md)
+* [next/image는 png를 어떻게 webp로 바꿔서 주는가](https://github.com/chromeheartz/TIL/blob/main/frontend/next/03.next%7Cimage%EB%8A%94%20png%EB%A5%BC%20%EC%96%B4%EB%96%BB%EA%B2%8C%20webp%EB%A1%9C%20%EB%B0%94%EA%BF%94%EC%84%9C%20%EC%A3%BC%EB%8A%94%EA%B0%80.md)
 
 
 
