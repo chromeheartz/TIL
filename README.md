@@ -55,6 +55,7 @@
 * [JSON.stringify는 값을 조용히 바꾼다](https://github.com/chromeheartz/TIL/blob/main/frontend/javascript/26.JSON.stringify%EB%8A%94%20%EA%B0%92%EC%9D%84%20%EC%A1%B0%EC%9A%A9%ED%9E%88%20%EB%B0%94%EA%BE%BC%EB%8B%A4.md)
 * [Rust가 JS 툴링을 먹어치운 과정](https://github.com/chromeheartz/TIL/blob/main/frontend/javascript/27.Rust%EA%B0%80%20JS%20%ED%88%B4%EB%A7%81%EC%9D%84%20%EB%A8%B9%EC%96%B4%EC%B9%98%EC%9A%B4%20%EA%B3%BC%EC%A0%95.md)
 * [가비지 컬렉션과 클로저: 안 쓰는 변수가 안 지워지는 이유](https://github.com/chromeheartz/TIL/blob/main/frontend/javascript/28.%EA%B0%80%EB%B9%84%EC%A7%80%20%EC%BB%AC%EB%A0%89%EC%85%98%EA%B3%BC%20%ED%81%B4%EB%A1%9C%EC%A0%80%3A%20%EC%95%88%20%EC%93%B0%EB%8A%94%20%EB%B3%80%EC%88%98%EA%B0%80%20%EC%95%88%20%EC%A7%80%EC%9B%8C%EC%A7%80%EB%8A%94%20%EC%9D%B4%EC%9C%A0.md)
+* [멀티스레드 자바스크립트, 세 번 만들어 본 실험](https://github.com/chromeheartz/TIL/blob/main/frontend/javascript/29.%EB%A9%80%ED%8B%B0%EC%8A%A4%EB%A0%88%EB%93%9C%20%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%2C%20%EC%84%B8%20%EB%B2%88%20%EB%A7%8C%EB%93%A4%EC%96%B4%20%EB%B3%B8%20%EC%8B%A4%ED%97%98.md)
 
 ### React
 
